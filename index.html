@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakshi | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">Sakshi</div>
+    <nav>
+        <ul id="menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <button id="themeToggle">🌙</button>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Sakshi</span></h1>
+        <p>Frontend Developer | Java Learner | UI Designer</p>
+        <div class="buttons">
+            <a href="#contact" class="btn primary">Hire Me</a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Computer Science student focused on building
+        responsive and modern web applications.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Java</div>
+        <div class="card">SQL</div>
+        <div class="card">Bootstrap</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <h3>Hostel Management System</h3>
+            <p>Centralized web-based hostel ERP system.</p>
+        </div>
+        <div class="project-card">
+            <h3>Student Result Portal</h3>
+            <p>Online result checking portal with secure login.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Feedback</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="your msg" placeholder="Your MSG"></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+    </form>
+    <p id="formMsg"></p>
+</section>
+
+<footer>
+    <p>© 2026 Sakshi Pandarkar | Designed with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
